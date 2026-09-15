@@ -1,0 +1,1 @@
+require 'luason'.globalized()
